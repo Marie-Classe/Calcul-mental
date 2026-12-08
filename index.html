@@ -77,7 +77,7 @@ body.focus .eq{font-size:56px}body.focus .atwrap iframe{height:calc(100vh - 24px
 @media(max-width:900px){.app{grid-template-columns:1fr}.chs{position:static;max-height:none;flex-direction:row;flex-wrap:wrap;gap:6px}.chs .cb{flex:none;padding:4px 6px;gap:0}.chs .cb .cd{font-size:17px;padding:2px 8px}.chs .cb>span:not(.cd):not(.ok){display:none}.chs .cb .ok{margin-left:4px}.flt{display:none}.it{grid-template-columns:1fr}.mdl .cols{grid-template-columns:1fr}.eq{font-size:34px}.sey .sy{font-size:44px}}
 .rgb{display:flex;gap:6px;flex-wrap:wrap;align-items:center;justify-content:center;margin:6px 0}.rgb span{color:var(--muted,var(--mut,#666));font-size:16px}.rgb button{border:2px solid var(--pr,var(--blue,var(--c,#555)));background:var(--panel,var(--card,#fff));color:var(--pr,var(--blue,var(--c,#222)));border-radius:20px;padding:2px 12px;font:inherit;font-weight:700;cursor:pointer}.rgb button[aria-pressed=true]{background:var(--pr,var(--blue,var(--c,#555)));color:#fff}
 @media(max-width:860px){.chs{flex-wrap:wrap!important;overflow:visible!important;gap:6px}.chs .cb{padding:4px 8px!important;gap:0!important;flex:none}.chs .cb>span:not(.cd):not(.ok){display:none}.chs .cb .cd{font-size:18px;padding:2px 10px}.chs .grp{display:none}}
-</style></head><body>
+</style><style id="uni">.sub{font-size:15px!important}header h1,.top h1{font-size:24px}</style></head><body>
 <header><div><h1>Dans mon cahier ! CP – Calcul mental et boulier</h1><div class="sub">30 séries · la leçon, les exercices corrigés par l’application, les cartes et l’atelier de calcul mental avec boulier</div></div>
 <div class="seg" id="hdt"><button data-t="ca" aria-pressed="false">🃏 Cartes</button><button data-t="les" aria-pressed="false">📖 Leçon</button><button data-t="ex" aria-pressed="false">✏️ Exercices</button><button data-t="at" aria-pressed="false">🧮 Atelier</button></div></header>
 <div class="app" id="app"><nav class="chs" id="chs"></nav><main class="board" id="main"></main></div>
@@ -2483,6 +2483,52 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&document.bo
 @keyframes qshk{0%,100%{transform:translateX(0)}25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
 #qt .qgh{position:fixed;z-index:9999;pointer-events:none;opacity:.95;box-shadow:0 6px 18px rgba(0,0,0,.3);margin:0}
 @media(max-width:600px){#qt .qlk{gap:10px}#qt .qlt,#qt .qlr{padding:8px;font-size:15px}}
+/* ===== Lecture au tableau : Test très agrandi ===== */
+#qt{gap:2vh;padding-top:1.2vh}
+#qt .qh{width:min(97vw,1800px)}
+#qt .qh b{font-size:clamp(26px,3.4vw,64px)}
+#qt .qb{font-size:clamp(20px,2.4vw,44px);padding:.3em .8em;border-radius:18px}
+#qt .qr{font-size:clamp(22px,2.6vw,48px)}
+#qt .qs{width:min(97vw,1800px)}
+#qt .qmsg{font-size:clamp(30px,4.2vw,80px)}
+#qt .qbig{font-size:clamp(100px,18vw,340px)}
+#qt .qtl{width:min(97vw,1800px)}
+#qt .qtile .ic{font-size:clamp(44px,6vw,110px)}#qt .qtile b{font-size:clamp(28px,3.6vw,70px)}#qt .qtile small{font-size:clamp(16px,2vw,36px)}
+#qt .qgrid{width:min(97vw,1800px)}#qt .qrw,#qt .qchip,#qt .qs1{font-size:clamp(18px,2vw,34px)!important}
+#qt .qc.qcd,#qt .qc,#qt .qc.card{width:min(97vw,1800px);min-height:0;flex:1 1 0;border-radius:32px;padding:2vh 3vw;overflow:auto;justify-content:safe center}
+#qt .qc svg,#qt .qc .dv svg{max-height:min(30vh,420px);width:auto;max-width:100%}
+#qt .qopts{flex:0 0 auto}#qt .qr{flex:0 0 auto}
+#qt .qr .qb[data-qt=skip],#qt .qr .qb[data-qt=stop]{font-size:clamp(16px,1.7vw,30px)!important;padding:.25em .9em!important}
+#qt{gap:1.4vh}
+#qt .kd{font-size:clamp(18px,2.1vw,38px)}
+#qt .qc .fr,#qt .qc .fq,#qt .qc .stm,#qt .qc .wd,#qt .qc .op,#qt .qc .bk,#qt .qc .rep{font-size:clamp(48px,7.2vw,150px)!important;line-height:1.15}
+#qt .qc .eq,#qt .qc .eq.sm{font-size:clamp(48px,7.2vw,150px);justify-content:center}
+#qt .qc .eq.sm{font-size:clamp(46px,6.4vw,130px)}
+#qt .qc .eq input.ans{font-size:inherit}
+#qt .dq{font-size:clamp(40px,5.6vw,120px)}
+#qt .da{font-size:clamp(38px,5vw,110px)}
+#qt .dx{font-size:clamp(22px,2.6vw,48px)}
+#qt .cl{font-size:clamp(34px,4.6vw,96px)}
+#qt .dv svg{max-height:min(34vh,460px)}
+#qt .qcd .em{font-size:clamp(90px,14vw,260px)}
+#qt .qopts{width:min(97vw,1800px);gap:2vh 2vw}
+#qt .qo{font-size:clamp(30px,3.9vw,84px)!important;padding:.22em .3em!important;border-width:4px}
+#qt .qopts.lg{grid-template-columns:1fr}#qt .qopts.lg .qo{font-size:clamp(26px,3.2vw,64px)!important}
+#qt .qexp{width:min(97vw,1800px);font-size:clamp(24px,2.8vw,52px)}
+#qt .pos{width:min(97vw,1800px)}#qt .prow{font-size:clamp(22px,2.6vw,48px)}#qt .pbar{height:24px}
+#qt .qbs{width:min(97vw,1800px)}#qt .qbt{font-size:clamp(24px,2.8vw,52px);min-height:20vh}#qt .qbd{grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr))}
+#qt .qlt,#qt .qlr{font-size:clamp(24px,3vw,58px);min-height:11vh}
+#qt .qk{max-width:min(97vw,1800px);font-size:clamp(20px,2.3vw,42px)}
+#qt .qstat{font-size:clamp(20px,2.4vw,44px)}
+#qt input.qin{font-size:clamp(22px,2.6vw,48px)}
+#qt{padding-bottom:9vh!important}
+#qt .qr:has(>[data-qt=skip]){position:fixed;left:2vw;bottom:1.4vh;z-index:3}
+#qt .qr:has(>[data-qt=stop]){position:fixed;right:2vw;bottom:1.4vh;z-index:3}
+#qt .qo{padding:.14em .3em!important;font-size:clamp(30px,3.7vw,80px)!important}
+#qt .qopts{gap:1.2vh 1.5vw}
+#qt .qc .bou{zoom:1.7}
+#qt .qc .fv{display:flex;align-items:center;justify-content:center;gap:2vw;flex-wrap:wrap}
+#qt .qc .fb,#qt .qc .fq{font-size:clamp(48px,7vw,150px)!important;line-height:1.1}
 </style><script>(function(){
 window.__QTCFG=function(){var QD=window.__QD,C0=window.__QDC||(window.__QDC={});
 var S=BY[cur];var RG=function(){return typeof rg!='undefined'?rg:0};
